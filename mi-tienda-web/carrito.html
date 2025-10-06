@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrito - Altamirano</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" class="logo" alt="Logo">
+    <h1>Altamirano</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="carrito.html" class="active">Carrito</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="carrito">
+    <h2>Tu Carrito de Compras</h2>
+    <div id="lista-carrito" class="grid-carrito"></div>
+    <h3 id="total"></h3>
+    <button id="vaciar" class="btn-vaciar">Vaciar carrito</button>
+  </main>
+
+  <footer>
+    <p>© 2025 Altamirano. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/carrito.js"></script>
+</body>
+</html>
